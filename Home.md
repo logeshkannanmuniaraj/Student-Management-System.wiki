@@ -1,5 +1,6 @@
 Welcome to the Student-Management-System wiki!
 Technologies: Java, Spring Boot, Thymeleaf, MySQL, HTML/CSS, JavaScript
+
 GitHub: github.com/logeshkannanmuniaraj/Student-Management-System
 
 * Developed a full-stack CRUD application for managing student records using Spring Boot and MVC architecture.
